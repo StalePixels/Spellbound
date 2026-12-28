@@ -1,0 +1,4 @@
+load.c
+@../../lib/gitinit2gameshit/src/file/sp_nex_data_seek.lst
+@../../lib/gitinit2gameshit/src/file/sp_nex_data_read.lst
+../../lib/gitinit2gameshit/src/sprite/sp_spr_layers_set.c
