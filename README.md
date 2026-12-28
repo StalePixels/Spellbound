@@ -4,9 +4,19 @@ A mod of the Spectrum 128K game Spellbound for the ZX Spectrum Next. The Magic K
 
 <img src="docs/screenshots/roof_garden.png" width="256" height="192" alt="The roof garden at night"> <img src="docs/screenshots/ballroom.png" width="256" height="192" alt="The balls of the ballroom"> <img src="docs/screenshots/most_magic_room.png" width="256" height="192" alt="Gimbal in his white-out">
 
-## The files
+## Get the game
 
-The game needs the original tape file, `Spellbound - 128k.tzx`, in the folder of `Spellbound.nex` on the SD card. When it is not there, the game downloads it through the Next's WiFi and saves it beside the NEX. Later runs need no network. The game checks the file at each start, and never writes over a file that is on the card.
+The game is on SPUN, the Next's package manager: [Spellbound Enhancer](https://spun.nextbestnetwork.com/catalogue/3g8vpa). On a Next with SPUN:
+
+```
+.spun get 3g8vpa
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/3g8vpa/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/spellbound](https://www.stalepixels.com/dev/spooge/spellbound/).
+
+## Start it
+
+Open `Spellbound.nex` in the NextZXOS Browser. The first run downloads the original tape file through the Next's WiFi and saves it as `Spellbound - 128k.tzx`, beside the NEX. Later runs need no network. You can also put the file there yourself. The game checks it at each start, and never writes over a file that is on the card.
 
 ## Keys
 
